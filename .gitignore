@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 myenv/
 *.pyc
@@ -7,4 +8,15 @@ myenv/
 .DS_Store
 .idea/
 .vscode/
+=======
+__pycache__/
+myenv/
+*.pyc
+*.pyo
+*.pyd
+.env
+.DS_Store
+.idea/
+.vscode/
+>>>>>>> 3ddf6872c9a239d78f87fa35ddd7a8dd62945b57
 heapdump_manager.log
